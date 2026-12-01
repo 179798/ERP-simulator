@@ -1,6 +1,6 @@
 # Preferencias de Comunicación Comercial — Business Partners
 
-**Matrícula:** 179798 · **Materia:** Bases de Datos · **Rama:** `feature/179798`.
+**Matrícula:** 179798 · **Materia:** Bases de Datos · **Rama:** `feature/179798-business-partners`.
 
 ## Objetivo y alcance
 
