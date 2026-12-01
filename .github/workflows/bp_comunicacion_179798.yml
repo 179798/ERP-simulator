@@ -1,7 +1,7 @@
 name: Business Partners Comunicacion BD 179798
 on:
   push:
-    branches: [feature/179798]
+    branches: [feature/179798-business-partners]
     paths:
       - 'Business-Partners/179798/**'
       - '.github/workflows/bp_comunicacion_179798.yml'
